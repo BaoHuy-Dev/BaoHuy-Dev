@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="390" viewBox="0 0 600 390">
+  <rect x="0.5" y="0.5" width="599" height="389" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+  <rect x="0.5" y="0.5" width="599" height="5" rx="2" fill="#1f6feb"/>
+  <text x="36" y="62" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" fill="#112c54">Song Anh HRM</text>
+  <rect x="36" y="82" width="434" height="30" rx="15" fill="#e7effb"/>
+  <text x="50" y="102" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#1f4f99">Sole developer  ·  In production since Oct 2026</text>
+  <text x="36" y="152" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#57606a">HR, payroll and project cost system for 70–100 users</text>
+  <rect x="36" y="186" width="9" height="3" rx="1" fill="#1f6feb"/><text x="56" y="193" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#24292f">Payroll engine on BigDecimal with versioned formulas</text><rect x="36" y="224" width="9" height="3" rx="1" fill="#1f6feb"/><text x="56" y="231" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#24292f">Append-only cost ledger, database-driven RBAC</text><rect x="36" y="262" width="9" height="3" rx="1" fill="#1f6feb"/><text x="56" y="269" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#24292f">Query-level data scoping and Entra ID single sign-on</text><rect x="36" y="300" width="9" height="3" rx="1" fill="#1f6feb"/><text x="56" y="307" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#24292f">1,400+ automated tests and end-to-end scenarios</text>
+  <line x1="36" y1="326" x2="564" y2="326" stroke="#d0d7de"/>
+  <text x="36" y="362" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#57606a">Java 21 · Spring Boot · PostgreSQL · React 19 · TypeScript · Docker</text>
+</svg>
